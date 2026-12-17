@@ -16,7 +16,7 @@ A sleek, minimal, and highly customizable homelab dashboard for monitoring your 
   - Card dimensions, rounding, padding, and opacity.
   - Dashboard and Section header fonts, sizes, and colors.
   - Global tag styling and placement.
-- **Mobile Friendly:** Fully responsive design that looks great on any screen.
+- **Mobile Friendly:** Fully responsive design that looks fantastic on any screen.
 
 ## 🚀 Quick Start (Docker)
 
