@@ -2,7 +2,7 @@
 
 A sleek, minimal, and highly customizable homelab dashboard for monitoring your local services and server health.
 
-<img src="/images/dashboard.png" width="750">
+<img src="images/dashboard.png" width="750">
 
 ## ✨ Features
 
@@ -85,12 +85,12 @@ rm -f data/config.json && rm -rf data/backgrounds/* && rm -rf data/icons/*
 
 ## 📷 Screenshots
 
-<img src="/images/note.png" width="300">
-<img src="/images/black.png" width="300">
-<img src="/images/gray.png" width="300">
-<img src="/images/frosted.png" width="300">
-<img src="/images/transparent.png" width="300">
-<img src="/images/appearance.png" width="300">
+<img src="images/note.png" width="300">
+<img src="images/black.png" width="300">
+<img src="images/gray.png" width="300">
+<img src="images/frosted.png" width="300">
+<img src="images/transparent.png" width="300">
+<img src="images/appearance.png" width="300">
 
 Background wallpapers can be found here:   
 https://4kwallpapers.com/nature/winter-mountain-24311.html   
